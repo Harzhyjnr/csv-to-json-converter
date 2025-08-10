@@ -1,0 +1,33 @@
+body {
+        font-family: Arial, sans-serif;
+        background:skyblue;
+        padding: 20px;
+        text-align: center;
+    }
+    h1 {
+        color: #333;
+    }
+    .container {
+        background: white;
+        padding: 20px;
+        max-width: 800px;
+        height: 100vh;
+        margin: auto;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    input[type="file"] {
+        padding: 10px;
+        cursor: pointer;
+        margin: 15px 0;
+    }
+    pre {
+        text-align: left;
+        background: #222;
+        color: #0f0;
+        padding: 15px;
+        border-radius: 5px;
+        overflow-x: auto;
+        max-height: 300px;
+    }
+    
